@@ -19,7 +19,7 @@
     "@fontsource/instrument-serif": "^5.3.0",
     "@tresjs/core": "^5.9.0",
     "gsap": "^3.15.0",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.6.4",
     "three": "^0.186.0",
     "vue": "^3.5.24"
   },
